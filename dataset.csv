@@ -1,0 +1,15 @@
+sentence,label
+The system should be fast,1
+The application should be user-friendly,1
+The software must be secure,1
+The system should be reliable,1
+The app should be easy to use,1
+The system must be scalable,1
+The system should be efficient,1
+The software should be simple,1
+The page should load within 2 seconds,0
+The system shall support 1000 users,0
+The application shall use AES encryption,0
+The system shall respond within 2 seconds,0
+The system shall maintain 99 percent uptime,0
+The login shall complete in 5 seconds,0
